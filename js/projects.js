@@ -338,6 +338,7 @@ const PROJECTS = [
       ["skin.aeon.fuse/aeon/menus_fg_skin_playback.webp", "Skin settings: Player", "Menus (Fused Glass)"],
       ["skin.aeon.fuse/aeon/menus_fg_skin_details.webp", "Skin settings: Information", "Menus (Fused Glass)"],
       ["skin.aeon.fuse/aeon/menus_fg_kodi_settings.webp", "A Kodi settings page, Interface", "Menus (Fused Glass)"],
+      ["skin.aeon.fuse/aeon/menus_fusion_skin_appearance.webp", "Skin settings: Theme & Style, Fusion style", "Menus (Fusion)"],
       ["skin.aeon.fuse/aeon/menus_aeon_context.webp", "Context menu on a film", "Menus (Aeon theme)"],
       ["skin.aeon.fuse/aeon/menus_aeon_info.webp", "Film information page, Lawrence of Arabia", "Menus (Aeon theme)"],
       ["skin.aeon.fuse/aeon/menus_aeon_skin_appearance.webp", "Skin settings: Theme & Style", "Menus (Aeon theme)"],
