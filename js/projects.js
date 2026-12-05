@@ -461,6 +461,7 @@ const PROJECTS = [
     name: "Curator",
     kind: "Docker app",
     license: "MIT",
+    releases: true,
     tagline: "An all-in-one media manager for music, movies, movie sets and TV shows.",
     about: [
       "Curator is a media manager built for Kodi. It covers the whole path from a finished download in Lidarr, Radarr, Sonarr to a Kodi library update.",
