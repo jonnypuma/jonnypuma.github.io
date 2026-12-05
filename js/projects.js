@@ -11,6 +11,7 @@ const REPO_SOURCE_URL = "https://jonnypuma.github.io/repository.skippyrepo/";
 const PROJECTS = [
   {
     id: "service.skippy",
+    extraLinks: [["Wiki guide", "https://github.com/jonnypuma/service.skippy/wiki"]],
     group: "kodi",
     band: true,
     name: "Skippy",
@@ -454,6 +455,7 @@ const PROJECTS = [
   /* ---------- Docker apps ---------- */
   {
     id: "curator",
+    extraLinks: [["Wiki guide", "https://github.com/jonnypuma/curator/wiki"]],
     group: "docker",
     band: true,
     name: "Curator",
