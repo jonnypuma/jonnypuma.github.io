@@ -79,7 +79,7 @@
     </div>`;
   }
   const skin = byId["skin.aeon.fuse"], sk = byId["service.skippy"];
-  $("#band-aeon").innerHTML = band(skin, "Flagship · Kodi skin", idx(skin, "aeon_movies_list"), [idx(skin, "fg_shows_523"), idx(skin, "music_home_nowplaying")], "About Aeon Fuse");
+  $("#band-aeon").innerHTML = band(skin, "Featured · Kodi skin", idx(skin, "aeon_movies_list"), [idx(skin, "fg_shows_523"), idx(skin, "music_home_nowplaying")], "About Aeon Fuse");
   $("#band-skippy").innerHTML = band(sk, "Kodi service", 6, [0, 11], "About Skippy");
   const cur = byId["curator"];
   $("#band-curator").innerHTML = band(cur, "Docker app", 1, [0], "About Curator");
