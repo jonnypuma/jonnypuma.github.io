@@ -344,6 +344,8 @@ const PROJECTS = [
       ["skin.aeon.fuse/aeon/menus_aeon_skin_appearance.webp", "Skin settings: Theme & Style", "Menus (Aeon theme)"],
       ["skin.aeon.fuse/aeon/menus_aeon_skin_home.webp", "Skin settings: Home", "Menus (Aeon theme)"],
       ["skin.aeon.fuse/aeon/menus_aeon_skin_playback.webp", "Skin settings: Player", "Menus (Aeon theme)"],
+      ["skin.aeon.fuse/aeon/menus_glass_info_film.webp", "Film information page, Lawrence of Arabia", "Menus (Aeon Glass)"],
+      ["skin.aeon.fuse/aeon/menus_glass_info_show.webp", "TV show information page, Last Samurai Standing", "Menus (Aeon Glass)"],
       ["skin.aeon.fuse/aeon/planner_youreon.webp", "Planner, Week view: Episode 10, You're on S2 E1", "Planner, screensavers and start-up"],
       ["skin.aeon.fuse/aeon/planner_watching.webp", "Planner, Week view: The Rings of Power, You're on S3 E3", "Planner, screensavers and start-up"],
       ["skin.aeon.fuse/aeon/screensaver.webp", "Screensaver", "Planner, screensavers and start-up"],
